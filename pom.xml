@@ -8,7 +8,7 @@
   <properties>
     <compiler-plugin.version>3.16.0</compiler-plugin.version>
     <docker-plugin.version>0.28.0</docker-plugin.version>
-    <doma.version>3.15.0</doma.version>
+    <doma.version>3.16.0</doma.version>
     <project.build.sourceEncoding>UTF-8</project.build.sourceEncoding>
     <project.reporting.outputEncoding>UTF-8</project.reporting.outputEncoding>
     <quarkus-doma.version>1.0.9</quarkus-doma.version>
