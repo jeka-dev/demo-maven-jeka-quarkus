@@ -8,14 +8,14 @@
   <properties>
     <compiler-plugin.version>3.16.0</compiler-plugin.version>
     <docker-plugin.version>0.28.0</docker-plugin.version>
-    <doma.version>3.16.0</doma.version>
+    <doma.version>3.16.1</doma.version>
     <project.build.sourceEncoding>UTF-8</project.build.sourceEncoding>
     <project.reporting.outputEncoding>UTF-8</project.reporting.outputEncoding>
     <quarkus-doma.version>1.0.9</quarkus-doma.version>
-    <quarkus-plugin.version>4.0.2</quarkus-plugin.version>
+    <quarkus-plugin.version>4.0.2.1</quarkus-plugin.version>
     <quarkus.platform.artifact-id>quarkus-bom</quarkus.platform.artifact-id>
     <quarkus.platform.group-id>io.quarkus</quarkus.platform.group-id>
-    <quarkus.platform.version>4.0.2</quarkus.platform.version>
+    <quarkus.platform.version>4.0.2.1</quarkus.platform.version>
     <surefire-plugin.version>3.7.0</surefire-plugin.version>
   </properties>
   <dependencyManagement>
